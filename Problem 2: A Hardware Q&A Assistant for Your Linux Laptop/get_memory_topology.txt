@@ -1,0 +1,29 @@
+# dmidecode 3.5
+Getting SMBIOS data from sysfs.
+
+Handle 0x0031, DMI type 16, 23 bytes
+Physical Memory Array
+	Location: System Board Or Motherboard
+	Use: System Memory
+	Error Correction Type: None
+	Maximum Capacity: 64 GB
+	Error Information Handle: Not Provided
+	Number Of Devices: 2
+
+Handle 0x0032, DMI type 17, 40 bytes
+Memory Device
+	Array Handle: 0x0031
+	Size: 16 GB
+	Locator: DIMM A
+	Type: DDR4
+	Speed: 3200 MT/s
+	Manufacturer: Samsung
+	Configured Memory Speed: 3200 MT/s
+
+Handle 0x0033, DMI type 17, 40 bytes
+Memory Device
+	Array Handle: 0x0031
+	Size: No Module Installed
+	Locator: DIMM B
+	Type: Unknown
+	Speed: Unknown

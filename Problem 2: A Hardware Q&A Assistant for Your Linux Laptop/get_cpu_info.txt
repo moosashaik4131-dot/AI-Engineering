@@ -1,0 +1,8 @@
+Architecture:                       x86_64
+CPU(s):                             8
+Model name:                         Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+Thread(s) per core:                 2
+Core(s) per socket:                 4
+Socket(s):                          1
+CPU max MHz:                        4200.0000
+L3 cache:                           8 MiB (1 instance)

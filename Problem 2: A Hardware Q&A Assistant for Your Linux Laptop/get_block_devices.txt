@@ -1,0 +1,1 @@
+{"blockdevices":[{"name":"nvme0n1","size":512110190592,"type":"disk","mountpoint":null,"model":"Samsung SSD 970 EVO","rota":false,"tran":"nvme","children":[{"name":"nvme0n1p1","mountpoint":"/boot/efi"},{"name":"nvme0n1p2","mountpoint":"/"}]}]}

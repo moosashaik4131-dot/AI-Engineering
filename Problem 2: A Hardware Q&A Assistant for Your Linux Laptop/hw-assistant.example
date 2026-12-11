@@ -1,0 +1,3 @@
+# Install with:  sudo visudo -f /etc/sudoers.d/hw-assistant   (replace YOUR_USER)
+# Grants passwordless root for exactly ONE read-only command with ONE fixed argument list.
+YOUR_USER ALL=(root) NOPASSWD: /usr/sbin/dmidecode -t memory
